@@ -1,0 +1,3 @@
+
+⌘K to generate a command
+i would like to create an image recognition app, we will have a web page where the user can upload an image to the server, the server will run image recognition algorithm and will return to the user what the image contains, please implement the ui with react and the server code in python with fastapi
